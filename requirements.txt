@@ -1,0 +1,7 @@
+tensorflow
+numpy
+matplotlib
+opencv-python
+kagglehub
+scikit-learn
+seaborn 
